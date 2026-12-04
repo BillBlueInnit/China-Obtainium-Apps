@@ -1,0 +1,143 @@
+[
+  {
+    "name": "高德地图",
+    "package": "com.autonavi.minimap",
+    "category": "travel",
+    "source_type": "vivo",
+    "source_url": "https://detail-browser.vivo.com.cn/v115/index.html?appId=46525",
+    "official_url": "https://detail-browser.vivo.com.cn/v115/index.html?appId=46525",
+    "checked_on": "2026-12-04",
+    "status": "verified",
+    "notes": "已比对商店元数据和 APK 清单。",
+    "verification": {
+      "date": "2026-12-04",
+      "version": "17.05.0.2005",
+      "version_code": "170500",
+      "publisher": "北京高德图强科技有限公司",
+      "certificates": [
+        "b36c0b80cb2417e7fe4c3df01a2d163a7d8443604dd276a2bc1ab0d325102e3e"
+      ]
+    }
+  },
+  {
+    "name": "百度地图",
+    "package": "com.baidu.BaiduMap",
+    "category": "travel",
+    "source_type": "vivo",
+    "source_url": "https://detail-browser.vivo.com.cn/v115/index.html?appId=47944",
+    "official_url": "https://detail-browser.vivo.com.cn/v115/index.html?appId=47944",
+    "checked_on": "2026-12-04",
+    "status": "verified",
+    "notes": "已比对商店元数据和 APK 清单。",
+    "verification": {
+      "date": "2026-12-04",
+      "version": "22.3.0",
+      "version_code": "1680",
+      "publisher": "北京百度网讯科技有限公司",
+      "certificates": [
+        "a6ef817bfd6c083442a149856e51036f6912c2db6b6009db8127cdd641e295a9"
+      ]
+    }
+  },
+  {
+    "name": "腾讯地图",
+    "package": "com.tencent.map",
+    "category": "travel",
+    "source_type": "vivo",
+    "source_url": "https://detail-browser.vivo.com.cn/v115/index.html?appId=46704",
+    "official_url": "https://detail-browser.vivo.com.cn/v115/index.html?appId=46704",
+    "checked_on": "2026-12-04",
+    "status": "verified",
+    "notes": "已比对商店元数据和 APK 清单。",
+    "verification": {
+      "date": "2026-12-04",
+      "version": "11.8.1",
+      "version_code": "6031",
+      "publisher": "深圳市腾讯计算机系统有限公司",
+      "certificates": [
+        "852c4f6d5996886b93de51a8da8978774845ad08b1121ca2f161b8d8c2cf25e5"
+      ]
+    }
+  },
+  {
+    "name": "滴滴出行",
+    "package": "com.sdu.didi.psnger",
+    "category": "travel",
+    "source_type": "vivo",
+    "source_url": "https://detail-browser.vivo.com.cn/v115/index.html?appId=48234",
+    "official_url": "https://detail-browser.vivo.com.cn/v115/index.html?appId=48234",
+    "checked_on": "2026-12-04",
+    "status": "verified",
+    "notes": "已比对商店元数据和 APK 清单。",
+    "verification": {
+      "date": "2026-12-04",
+      "version": "8.1.0",
+      "version_code": "1208010004",
+      "publisher": "滴滴出行（北京）网络平台技术有限公司",
+      "certificates": [
+        "613cc829902938fe4074bbc839f1fcdd332640df9217b95c602bd590e82a7551"
+      ]
+    }
+  },
+  {
+    "name": "哈啰",
+    "package": "com.jingyao.easybike",
+    "category": "travel",
+    "source_type": "vivo",
+    "source_url": "https://detail-browser.vivo.com.cn/v115/index.html?appId=1615972",
+    "official_url": "https://detail-browser.vivo.com.cn/v115/index.html?appId=1615972",
+    "checked_on": "2026-12-04",
+    "status": "verified",
+    "notes": "已比对商店元数据和 APK 清单。",
+    "verification": {
+      "date": "2026-12-04",
+      "version": "7.0.91",
+      "version_code": "1070091",
+      "publisher": "上海哈啰普惠科技有限公司",
+      "certificates": [
+        "ce4ac58680e920f9642a589ffae4cdb4bd4461cb53487afbbc9fc613ae35804e"
+      ]
+    }
+  },
+  {
+    "name": "铁路12306",
+    "package": "com.MobileTicket",
+    "category": "travel",
+    "source_type": "vivo",
+    "source_url": "https://detail-browser.vivo.com.cn/v115/index.html?appId=49322",
+    "official_url": "https://detail-browser.vivo.com.cn/v115/index.html?appId=49322",
+    "checked_on": "2026-12-04",
+    "status": "verified",
+    "notes": "已比对商店元数据和 APK 清单。",
+    "verification": {
+      "date": "2026-12-04",
+      "version": "5.9.6.8",
+      "version_code": "280",
+      "publisher": "中国铁道科学研究院集团有限公司",
+      "certificates": [
+        "53a2508d2efcef95deadf8ff74ef41eadcd1e96fbcc49b53d741787806c01904"
+      ]
+    }
+  },
+  {
+    "name": "航旅纵横",
+    "package": "com.umetrip.android.msky.app",
+    "category": "travel",
+    "source_type": "vivo",
+    "source_url": "https://detail-browser.vivo.com.cn/v115/index.html?appId=63855",
+    "official_url": "https://detail-browser.vivo.com.cn/v115/index.html?appId=63855",
+    "checked_on": "2026-12-04",
+    "status": "verified",
+    "notes": "已比对商店元数据和 APK 清单。",
+    "verification": {
+      "date": "2026-12-04",
+      "version": "8.6.9",
+      "version_code": "702",
+      "publisher": "中航信移动科技股份有限公司",
+      "certificates": [
+        "35c615b1d76e5909de3a650e276ad3978144dfdeaef54478f7a3124208a3cf38",
+        "a9aeb6f674870d164b77eec54e8641de27ecdc038fef540351654fa5aa88bdba"
+      ]
+    }
+  }
+]

@@ -1,0 +1,182 @@
+[
+  {
+    "name": "夸克",
+    "package": "com.quark.browser",
+    "category": "tools",
+    "source_type": "vivo",
+    "source_url": "https://detail-browser.vivo.com.cn/v115/index.html?appId=1632237",
+    "official_url": "https://detail-browser.vivo.com.cn/v115/index.html?appId=1632237",
+    "checked_on": "2026-12-04",
+    "status": "verified",
+    "notes": "已比对商店元数据和 APK 清单。",
+    "verification": {
+      "date": "2026-12-04",
+      "version": "10.22.5.1200",
+      "version_code": "1200",
+      "publisher": "广州市动悦信息技术有限公司",
+      "certificates": [
+        "bbe2ff269828a0d922498ee87f65afe769c27d62f489d5c19b9cc6c444c80811"
+      ]
+    }
+  },
+  {
+    "name": "百度",
+    "package": "com.baidu.searchbox",
+    "category": "tools",
+    "source_type": "vivo",
+    "source_url": "https://detail-browser.vivo.com.cn/v115/index.html?appId=47972",
+    "official_url": "https://detail-browser.vivo.com.cn/v115/index.html?appId=47972",
+    "checked_on": "2026-12-04",
+    "status": "verified",
+    "notes": "已比对商店元数据和 APK 清单。",
+    "verification": {
+      "date": "2026-12-04",
+      "version": "15.86.0.10",
+      "version_code": "514589952",
+      "publisher": "百度在线网络技术（北京）有限公司",
+      "certificates": [
+        "a6ef817bfd6c083442a149856e51036f6912c2db6b6009db8127cdd641e295a9"
+      ]
+    }
+  },
+  {
+    "name": "UC浏览器",
+    "package": "com.UCMobile",
+    "category": "tools",
+    "source_type": "vivo",
+    "source_url": "https://detail-browser.vivo.com.cn/v115/index.html?appId=47915",
+    "official_url": "https://detail-browser.vivo.com.cn/v115/index.html?appId=47915",
+    "checked_on": "2026-12-04",
+    "status": "verified",
+    "notes": "已比对商店元数据和 APK 清单。",
+    "verification": {
+      "date": "2026-12-04",
+      "version": "19.3.2.1568",
+      "version_code": "11568",
+      "publisher": "广州市动景计算机科技有限公司",
+      "certificates": [
+        "bbe2ff269828a0d922498ee87f65afe769c27d62f489d5c19b9cc6c444c80811"
+      ]
+    }
+  },
+  {
+    "name": "WPS Office",
+    "package": "cn.wps.moffice_eng",
+    "category": "tools",
+    "source_type": "vivo",
+    "source_url": "https://detail-browser.vivo.com.cn/v115/index.html?appId=48360",
+    "official_url": "https://detail-browser.vivo.com.cn/v115/index.html?appId=48360",
+    "checked_on": "2026-12-04",
+    "status": "verified",
+    "notes": "已比对商店元数据和 APK 清单。",
+    "verification": {
+      "date": "2026-12-04",
+      "version": "26.11.2",
+      "version_code": "2012",
+      "publisher": "珠海金山办公软件有限公司",
+      "certificates": [
+        "643990878d3ca83952a5be5f3e58d9f8bb6cdc57bf0f228700212071c68db3d7"
+      ]
+    }
+  },
+  {
+    "name": "百度网盘",
+    "package": "com.baidu.netdisk",
+    "category": "tools",
+    "source_type": "vivo",
+    "source_url": "https://detail-browser.vivo.com.cn/v115/index.html?appId=48647",
+    "official_url": "https://detail-browser.vivo.com.cn/v115/index.html?appId=48647",
+    "checked_on": "2026-12-04",
+    "status": "verified",
+    "notes": "已比对商店元数据和 APK 清单。",
+    "verification": {
+      "date": "2026-12-04",
+      "version": "13.38.5",
+      "version_code": "4290",
+      "publisher": "北京度友科技有限公司",
+      "certificates": [
+        "a2849692699d788121c196ec0b2c93861baf62c7a4d930d01390f8a24e0cc06c"
+      ]
+    }
+  },
+  {
+    "name": "阿里云盘",
+    "package": "com.alicloud.databox",
+    "category": "tools",
+    "source_type": "vivo",
+    "source_url": "https://detail-browser.vivo.com.cn/v115/index.html?appId=3052448",
+    "official_url": "https://detail-browser.vivo.com.cn/v115/index.html?appId=3052448",
+    "checked_on": "2026-12-04",
+    "status": "verified",
+    "notes": "已比对商店元数据和 APK 清单。",
+    "verification": {
+      "date": "2026-12-04",
+      "version": "6.21.1",
+      "version_code": "282",
+      "publisher": "杭州短趣网络传媒技术有限公司",
+      "certificates": [
+        "9829ab3ff912e3cc33d519da65af54f0c5ae8dc0b5fe6b77ce87700019288884"
+      ]
+    }
+  },
+  {
+    "name": "迅雷",
+    "package": "com.xunlei.downloadprovider",
+    "category": "tools",
+    "source_type": "vivo",
+    "source_url": "https://detail-browser.vivo.com.cn/v115/index.html?appId=48141",
+    "official_url": "https://detail-browser.vivo.com.cn/v115/index.html?appId=48141",
+    "checked_on": "2026-12-04",
+    "status": "verified",
+    "notes": "已比对商店元数据和 APK 清单。",
+    "verification": {
+      "date": "2026-12-04",
+      "version": "25.3.40.329",
+      "version_code": "18329",
+      "publisher": "深圳市迅雷网络技术有限公司",
+      "certificates": [
+        "72655c783dcc0cb041a258eb155edeb2fb221b1df2e62b384056af0c7cbdbfb5"
+      ]
+    }
+  },
+  {
+    "name": "讯飞输入法",
+    "package": "com.iflytek.inputmethod",
+    "category": "tools",
+    "source_type": "vivo",
+    "source_url": "https://detail-browser.vivo.com.cn/v115/index.html?appId=42218",
+    "official_url": "https://detail-browser.vivo.com.cn/v115/index.html?appId=42218",
+    "checked_on": "2026-12-04",
+    "status": "verified",
+    "notes": "已比对商店元数据和 APK 清单。",
+    "verification": {
+      "date": "2026-12-04",
+      "version": "16.0.5",
+      "version_code": "16032",
+      "publisher": "合肥科讯创想软件开发有限公司",
+      "certificates": [
+        "8e28b81d19efb0065cf017a31f1e86af48c652e4b88cc51e27f592fd3b2c4fc3"
+      ]
+    }
+  },
+  {
+    "name": "搜狗输入法",
+    "package": "com.sohu.inputmethod.sogou",
+    "category": "tools",
+    "source_type": "vivo",
+    "source_url": "https://detail-browser.vivo.com.cn/v115/index.html?appId=3176",
+    "official_url": "https://detail-browser.vivo.com.cn/v115/index.html?appId=3176",
+    "checked_on": "2026-12-04",
+    "status": "verified",
+    "notes": "已比对商店元数据和 APK 清单。",
+    "verification": {
+      "date": "2026-12-04",
+      "version": "20.21.1",
+      "version_code": "2661",
+      "publisher": "北京搜狗科技发展有限公司",
+      "certificates": [
+        "01cb5a64feb3f6169e9dbe9c4304b1a7fab12c92af6814dd5f9892aabc01f0f3"
+      ]
+    }
+  }
+]

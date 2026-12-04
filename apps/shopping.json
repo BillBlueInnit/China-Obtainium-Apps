@@ -1,0 +1,162 @@
+[
+  {
+    "name": "支付宝",
+    "package": "com.eg.android.AlipayGphone",
+    "category": "shopping",
+    "source_type": "vivo",
+    "source_url": "https://detail-browser.vivo.com.cn/v115/index.html?appId=44428",
+    "official_url": "https://detail-browser.vivo.com.cn/v115/index.html?appId=44428",
+    "checked_on": "2026-12-04",
+    "status": "verified",
+    "notes": "vivo 渠道提供 Android APK，已核对包名与版本。",
+    "verification": {
+      "date": "2026-12-04",
+      "version": "12.12.60.8100",
+      "version_code": "212511",
+      "publisher": "支付宝（杭州）数字服务技术有限公司",
+      "certificates": [
+        "389b49f7832f53e9017923220aa85e14dfaa4886ecd7428818bf339543cf498a"
+      ]
+    }
+  },
+  {
+    "name": "淘宝",
+    "package": "com.taobao.taobao",
+    "category": "shopping",
+    "source_type": "vivo",
+    "source_url": "https://detail-browser.vivo.com.cn/v115/index.html?appId=48002",
+    "official_url": "https://detail-browser.vivo.com.cn/v115/index.html?appId=48002",
+    "checked_on": "2026-12-04",
+    "status": "verified",
+    "notes": "vivo 渠道提供 Android APK，已核对包名与版本。",
+    "verification": {
+      "date": "2026-12-04",
+      "version": "10.69.20",
+      "version_code": "868",
+      "publisher": "浙江淘宝网络有限公司",
+      "certificates": [
+        "c5e9bc4c5cc7a34482c627cb9a76b88e30b509d0da3ba54a66274200e19c2743"
+      ]
+    }
+  },
+  {
+    "name": "京东",
+    "package": "com.jingdong.app.mall",
+    "category": "shopping",
+    "source_type": "vivo",
+    "source_url": "https://detail-browser.vivo.com.cn/v115/index.html?appId=46455",
+    "official_url": "https://detail-browser.vivo.com.cn/v115/index.html?appId=46455",
+    "checked_on": "2026-12-04",
+    "status": "verified",
+    "notes": "已比对商店元数据和 APK 清单。",
+    "verification": {
+      "date": "2026-12-04",
+      "version": "16.2.0",
+      "version_code": "103046",
+      "publisher": "北京京东世纪贸易有限公司",
+      "certificates": [
+        "a5fdbfa8a769a9f2041c7f6706a52b8d981c0f12a6f10e989a9f583a43ed217d"
+      ]
+    }
+  },
+  {
+    "name": "拼多多",
+    "package": "com.xunmeng.pinduoduo",
+    "category": "shopping",
+    "source_type": "vivo",
+    "source_url": "https://detail-browser.vivo.com.cn/v115/index.html?appId=472456",
+    "official_url": "https://detail-browser.vivo.com.cn/v115/index.html?appId=472456",
+    "checked_on": "2026-12-04",
+    "status": "verified",
+    "notes": "已比对商店元数据和 APK 清单。",
+    "verification": {
+      "date": "2026-12-04",
+      "version": "8.34.0",
+      "version_code": "83400",
+      "publisher": "上海寻梦信息技术有限公司",
+      "certificates": [
+        "dd3923e78df33f08b0fb4a533ab1e860425ca7f6777fbe14f85a6cf5687143d6"
+      ]
+    }
+  },
+  {
+    "name": "闲鱼",
+    "package": "com.taobao.idlefish",
+    "category": "shopping",
+    "source_type": "vivo",
+    "source_url": "https://detail-browser.vivo.com.cn/v115/index.html?appId=1555053",
+    "official_url": "https://detail-browser.vivo.com.cn/v115/index.html?appId=1555053",
+    "checked_on": "2026-12-04",
+    "status": "verified",
+    "notes": "已比对商店元数据和 APK 清单。",
+    "verification": {
+      "date": "2026-12-04",
+      "version": "7.29.40",
+      "version_code": "534",
+      "publisher": "浙江阿里巴巴闲鱼网络科技有限公司",
+      "certificates": [
+        "e4c15e30502f8da0e878e0fe73877403b8d99f8f761809507a6512ecfed84909"
+      ]
+    }
+  },
+  {
+    "name": "得物",
+    "package": "com.shizhuang.duapp",
+    "category": "shopping",
+    "source_type": "vivo",
+    "source_url": "https://detail-browser.vivo.com.cn/v115/index.html?appId=553351",
+    "official_url": "https://detail-browser.vivo.com.cn/v115/index.html?appId=553351",
+    "checked_on": "2026-12-04",
+    "status": "verified",
+    "notes": "已比对商店元数据和 APK 清单。",
+    "verification": {
+      "date": "2026-12-04",
+      "version": "6.5.5",
+      "version_code": "1177",
+      "publisher": "上海得物信息集团有限公司",
+      "certificates": [
+        "ebb492d45cd4c9722430f9f2fd0b5286974731c95072a680c174b50cf4f5e1ed"
+      ]
+    }
+  },
+  {
+    "name": "美团",
+    "package": "com.sankuai.meituan",
+    "category": "shopping",
+    "source_type": "vivo",
+    "source_url": "https://detail-browser.vivo.com.cn/v115/index.html?appId=47892",
+    "official_url": "https://detail-browser.vivo.com.cn/v115/index.html?appId=47892",
+    "checked_on": "2026-12-04",
+    "status": "verified",
+    "notes": "已比对商店元数据和 APK 清单。",
+    "verification": {
+      "date": "2026-12-04",
+      "version": "12.70.402",
+      "version_code": "1200700402",
+      "publisher": "厦门三快在线科技有限公司",
+      "certificates": [
+        "73a611c3a01dc6e11388873daeee1e556ad9e5768e5c222055f508a24c3a8215"
+      ]
+    }
+  },
+  {
+    "name": "淘宝闪购（原饿了么）",
+    "package": "me.ele",
+    "category": "shopping",
+    "source_type": "vivo",
+    "source_url": "https://detail-browser.vivo.com.cn/v115/index.html?appId=53989",
+    "official_url": "https://detail-browser.vivo.com.cn/v115/index.html?appId=53989",
+    "checked_on": "2026-12-04",
+    "status": "verified",
+    "notes": "原饿了么。应用商店当前显示为淘宝闪购，Android 包名 me.ele。",
+    "verification": {
+      "date": "2026-12-04",
+      "version": "12.11.68",
+      "version_code": "1626",
+      "publisher": "上海拉扎斯信息科技有限公司",
+      "certificates": [
+        "3542d5a0ae703e13044b8007675c4fc72c146cc908bef109be966d30b87fcae8"
+      ]
+    }
+  }
+]

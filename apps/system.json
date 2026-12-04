@@ -1,0 +1,114 @@
+[
+  {
+    "name": "小米社区",
+    "package": "com.xiaomi.vipaccount",
+    "category": "system",
+    "source_type": null,
+    "source_url": null,
+    "official_url": "https://www.xiaomi.cn/",
+    "checked_on": "2026-12-04",
+    "status": "pending",
+    "notes": "小米社区官网公布了该包名。官网链接指向的小米应用商店详情本次返回 HTTP 404，暂缺稳定可用的更新源。",
+    "verification": null
+  },
+  {
+    "name": "小米运动健康",
+    "package": "com.mi.health",
+    "category": "system",
+    "source_type": "vivo",
+    "source_url": "https://detail-browser.vivo.com.cn/v115/index.html?appId=2762061",
+    "official_url": "https://detail-browser.vivo.com.cn/v115/index.html?appId=2762061",
+    "checked_on": "2026-12-04",
+    "status": "verified",
+    "notes": "已比对商店元数据和 APK 清单。",
+    "verification": {
+      "date": "2026-12-04",
+      "version": "3.59.2",
+      "version_code": "359002",
+      "publisher": "小米科技有限责任公司",
+      "certificates": [
+        "c9009d01ebf9f5d0302bc71b2fe9aa9a47a432bba17308a3111b75d7b2149025"
+      ]
+    }
+  },
+  {
+    "name": "华为运动健康",
+    "package": "com.huawei.health",
+    "category": "system",
+    "source_type": "vivo",
+    "source_url": "https://detail-browser.vivo.com.cn/v115/index.html?appId=771135",
+    "official_url": "https://consumer.huawei.com/cn/support/content/zh-cn15981770/",
+    "checked_on": "2026-12-04",
+    "status": "verified",
+    "notes": "已使用 Android SDK 对该渠道 APK 执行全包验签。",
+    "verification": {
+      "date": "2026-12-04",
+      "version": "17.0.10.330",
+      "version_code": "1700010330",
+      "publisher": "华为软件技术有限公司",
+      "certificates": [
+        "b92825c2bd5d6d6d1e7f39eecd17843b7d9016f611136b75441bc6f4d3f00f05"
+      ]
+    }
+  },
+  {
+    "name": "华为智慧生活",
+    "package": "com.huawei.smarthome",
+    "category": "system",
+    "source_type": "vivo",
+    "source_url": "https://detail-browser.vivo.com.cn/v115/index.html?appId=2093351",
+    "official_url": "https://detail-browser.vivo.com.cn/v115/index.html?appId=2093351",
+    "checked_on": "2026-12-04",
+    "status": "verified",
+    "notes": "已比对商店元数据和 APK 清单。",
+    "verification": {
+      "date": "2026-12-04",
+      "version": "17.0.5.313",
+      "version_code": "2021705313",
+      "publisher": "华为软件技术有限公司",
+      "certificates": [
+        "e55977ea94eff538744f93301a1f8b5015c8c575fe36b76b9cb4902791adcca4"
+      ]
+    }
+  },
+  {
+    "name": "OPPO社区",
+    "package": "com.oppo.community",
+    "category": "system",
+    "source_type": "direct_apk",
+    "source_url": "https://imgfs.oppo.cn/uploads/common/OPPOCommunity.apk?v=2022-11-04",
+    "official_url": "https://www.oppo.cn/",
+    "checked_on": "2026-12-04",
+    "status": "verified",
+    "notes": "中国大陆版。使用官方固定地址，通过 APK 部分内容哈希检查更新。",
+    "verification": {
+      "date": "2026-12-04",
+      "version": "4.49.1",
+      "version_code": "404901",
+      "publisher": "OPPO",
+      "certificates": [
+        "84d27678adf5babdc2a65d89dd2a77f08abe16a0b76183324ccaa9b3d648465a"
+      ]
+    }
+  },
+  {
+    "name": "vivo官网",
+    "package": "com.vivo.space",
+    "category": "system",
+    "source_type": "html",
+    "source_url": "https://www.vivo.com.cn/floating/downLoad",
+    "official_url": "https://www.vivo.com.cn/vivo/download.html",
+    "checked_on": "2026-12-04",
+    "status": "verified",
+    "notes": "非 vivo 手机分发渠道。vivo 预装渠道同包名、签名不同。",
+    "verification": {
+      "date": "2026-12-04",
+      "version": "13.6.2.0",
+      "version_code": "13620",
+      "publisher": "广东天宸网络科技有限公司",
+      "certificates": [
+        "6d45828f9e051c1437a60e9804ec2eb40a590928bb6850234226349afb3d40c7"
+      ]
+    }
+  }
+]

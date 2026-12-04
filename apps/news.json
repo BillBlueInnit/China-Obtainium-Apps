@@ -1,0 +1,144 @@
+[
+  {
+    "name": "今日头条",
+    "package": "com.ss.android.article.news",
+    "category": "news",
+    "source_type": "vivo",
+    "source_url": "https://detail-browser.vivo.com.cn/v115/index.html?appId=48065",
+    "official_url": "https://detail-browser.vivo.com.cn/v115/index.html?appId=48065",
+    "checked_on": "2026-12-04",
+    "status": "verified",
+    "notes": "已比对商店元数据和 APK 清单。",
+    "verification": {
+      "date": "2026-12-04",
+      "version": "19.4.0",
+      "version_code": "19400",
+      "publisher": "北京抖音信息服务有限公司",
+      "certificates": [
+        "5182ae3b1b85337bb182cf24882449f84447ded18e296a747a9f6a0a2622512e",
+        "d7811ec4166fea6cc720ba66699dc84b584ac9e6986613a76d4e43d8cbe32b27"
+      ]
+    }
+  },
+  {
+    "name": "澎湃新闻",
+    "package": "com.wondertek.paper",
+    "category": "news",
+    "source_type": "vivo",
+    "source_url": "https://detail-browser.vivo.com.cn/v115/index.html?appId=52937",
+    "official_url": "https://detail-browser.vivo.com.cn/v115/index.html?appId=52937",
+    "checked_on": "2026-12-04",
+    "status": "verified",
+    "notes": "已比对商店元数据和 APK 清单。",
+    "verification": {
+      "date": "2026-12-04",
+      "version": "12.1.1",
+      "version_code": "12110",
+      "publisher": "上海东方报业有限公司",
+      "certificates": [
+        "7049b623b8fa2094a424eab4d1f8b46b6e1144e7990b6595472c33517d6f7f7e"
+      ]
+    }
+  },
+  {
+    "name": "网易新闻",
+    "package": "com.netease.newsreader.activity",
+    "category": "news",
+    "source_type": "vivo",
+    "source_url": "https://detail-browser.vivo.com.cn/v115/index.html?appId=40423",
+    "official_url": "https://detail-browser.vivo.com.cn/v115/index.html?appId=40423",
+    "checked_on": "2026-12-04",
+    "status": "verified",
+    "notes": "已比对商店元数据和 APK 清单。",
+    "verification": {
+      "date": "2026-12-04",
+      "version": "118.1",
+      "version_code": "2037",
+      "publisher": "网易传媒科技（北京）有限公司",
+      "certificates": [
+        "dfc445fe6bfd9644ec67d440822206d3e9735a30d50a5335e084f2117e5c9352"
+      ]
+    }
+  },
+  {
+    "name": "微信读书",
+    "package": "com.tencent.weread",
+    "category": "news",
+    "source_type": "vivo",
+    "source_url": "https://detail-browser.vivo.com.cn/v115/index.html?appId=392326",
+    "official_url": "https://detail-browser.vivo.com.cn/v115/index.html?appId=392326",
+    "checked_on": "2026-12-04",
+    "status": "verified",
+    "notes": "已比对商店元数据和 APK 清单。",
+    "verification": {
+      "date": "2026-12-04",
+      "version": "10.2.2",
+      "version_code": "10167650",
+      "publisher": "广州腾讯科技有限公司",
+      "certificates": [
+        "e4dd2f049941989ffafa45aef52eda9701372c27bc1708e89c217935140bfa1c"
+      ]
+    }
+  },
+  {
+    "name": "起点读书",
+    "package": "com.qidian.QDReader",
+    "category": "news",
+    "source_type": "vivo",
+    "source_url": "https://detail-browser.vivo.com.cn/v115/index.html?appId=47471",
+    "official_url": "https://detail-browser.vivo.com.cn/v115/index.html?appId=47471",
+    "checked_on": "2026-12-04",
+    "status": "verified",
+    "notes": "已比对商店元数据和 APK 清单。",
+    "verification": {
+      "date": "2026-12-04",
+      "version": "7.9.486",
+      "version_code": "2026",
+      "publisher": "上海玄霆娱乐信息科技有限公司",
+      "certificates": [
+        "675e09c940ea63c6fde1552eb8c868743335df7fa60f1ef864ebc13612cc957e"
+      ]
+    }
+  },
+  {
+    "name": "番茄小说",
+    "package": "com.dragon.read",
+    "category": "news",
+    "source_type": "vivo",
+    "source_url": "https://detail-browser.vivo.com.cn/v115/index.html?appId=2801778",
+    "official_url": "https://detail-browser.vivo.com.cn/v115/index.html?appId=2801778",
+    "checked_on": "2026-12-04",
+    "status": "verified",
+    "notes": "已比对商店元数据和 APK 清单。",
+    "verification": {
+      "date": "2026-12-04",
+      "version": "7.4.7.32",
+      "version_code": "74732",
+      "publisher": "北京臻鼎科技有限公司",
+      "certificates": [
+        "1a5a89132e82ed5b9b2aa05cbf138b6a00096326cf90a1c17480aa0af1f0a163",
+        "c6bbd352ee9ccfbdec729ba9260d5fd8a48ca163379ff2c0d741dd2ec2bfd0d9"
+      ]
+    }
+  },
+  {
+    "name": "七猫小说",
+    "package": "com.kmxs.reader",
+    "category": "news",
+    "source_type": "vivo",
+    "source_url": "https://detail-browser.vivo.com.cn/v115/index.html?appId=2243323",
+    "official_url": "https://detail-browser.vivo.com.cn/v115/index.html?appId=2243323",
+    "checked_on": "2026-12-04",
+    "status": "verified",
+    "notes": "已比对商店元数据和 APK 清单。",
+    "verification": {
+      "date": "2026-12-04",
+      "version": "8.12",
+      "version_code": "81200",
+      "publisher": "上海七猫文化传媒有限公司",
+      "certificates": [
+        "36b8b3b7b606b98e71676c25dd96104698028ea28ca340e10eee44045f66be04"
+      ]
+    }
+  }
+]

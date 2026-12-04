@@ -1,0 +1,144 @@
+[
+  {
+    "name": "哔哩哔哩",
+    "package": "tv.danmaku.bili",
+    "category": "video",
+    "source_type": "vivo",
+    "source_url": "https://detail-browser.vivo.com.cn/v115/index.html?appId=48666",
+    "official_url": "https://detail-browser.vivo.com.cn/v115/index.html?appId=48666",
+    "checked_on": "2026-12-04",
+    "status": "verified",
+    "notes": "已比对商店元数据和 APK 清单。",
+    "verification": {
+      "date": "2026-12-04",
+      "version": "9.22.0",
+      "version_code": "9220300",
+      "publisher": "上海宽娱数码科技有限公司",
+      "certificates": [
+        "93ba270f5521139ecafe4bb638ac5b1198bc548f62d9fd8f8580a079faf5910e"
+      ]
+    }
+  },
+  {
+    "name": "抖音",
+    "package": "com.ss.android.ugc.aweme",
+    "category": "video",
+    "source_type": "vivo",
+    "source_url": "https://detail-browser.vivo.com.cn/v115/index.html?appId=1576137",
+    "official_url": "https://detail-browser.vivo.com.cn/v115/index.html?appId=1576137",
+    "checked_on": "2026-12-04",
+    "status": "verified",
+    "notes": "中国大陆版抖音。已核对 APK 包名、版本及该渠道的签名证书。",
+    "verification": {
+      "date": "2026-12-04",
+      "version": "41.4.0",
+      "version_code": "410401",
+      "publisher": "北京抖音科技有限公司",
+      "certificates": [
+        "5182ae3b1b85337bb182cf24882449f84447ded18e296a747a9f6a0a2622512e",
+        "d7811ec4166fea6cc720ba66699dc84b584ac9e6986613a76d4e43d8cbe32b27"
+      ]
+    }
+  },
+  {
+    "name": "快手",
+    "package": "com.smile.gifmaker",
+    "category": "video",
+    "source_type": "vivo",
+    "source_url": "https://detail-browser.vivo.com.cn/v115/index.html?appId=50615",
+    "official_url": "https://detail-browser.vivo.com.cn/v115/index.html?appId=50615",
+    "checked_on": "2026-12-04",
+    "status": "verified",
+    "notes": "已比对商店元数据和 APK 清单。",
+    "verification": {
+      "date": "2026-12-04",
+      "version": "14.10.40.51486",
+      "version_code": "51486",
+      "publisher": "北京快手科技有限公司",
+      "certificates": [
+        "0a350c6fbf39a939b34d4a4f470a93d961d554890ba8c37ff8ccceba0a3b1d7d",
+        "aedeeb75bf14f0827adb8cb415c1d16ad1be8f03e4e4d1087ab06e46e8032ff4"
+      ]
+    }
+  },
+  {
+    "name": "腾讯视频",
+    "package": "com.tencent.qqlive",
+    "category": "video",
+    "source_type": "vivo",
+    "source_url": "https://detail-browser.vivo.com.cn/v115/index.html?appId=43854",
+    "official_url": "https://detail-browser.vivo.com.cn/v115/index.html?appId=43854",
+    "checked_on": "2026-12-04",
+    "status": "verified",
+    "notes": "已比对商店元数据和 APK 清单。",
+    "verification": {
+      "date": "2026-12-04",
+      "version": "9.04.96.32587",
+      "version_code": "32587",
+      "publisher": "腾讯科技（北京）有限公司",
+      "certificates": [
+        "d0cc12cd7c250ff62b6c21580be8be276760ca09c7507dc791c56a3fb9b887de"
+      ]
+    }
+  },
+  {
+    "name": "爱奇艺",
+    "package": "com.qiyi.video",
+    "category": "video",
+    "source_type": "vivo",
+    "source_url": "https://detail-browser.vivo.com.cn/v115/index.html?appId=48012",
+    "official_url": "https://detail-browser.vivo.com.cn/v115/index.html?appId=48012",
+    "checked_on": "2026-12-04",
+    "status": "verified",
+    "notes": "已比对商店元数据和 APK 清单。",
+    "verification": {
+      "date": "2026-12-04",
+      "version": "17.11.7",
+      "version_code": "800171157",
+      "publisher": "北京爱奇艺科技有限公司",
+      "certificates": [
+        "bf46eae985c1ab0d636833670c3686bc443e49f37d75dec5909adcb587a80ab4"
+      ]
+    }
+  },
+  {
+    "name": "优酷",
+    "package": "com.youku.phone",
+    "category": "video",
+    "source_type": "vivo",
+    "source_url": "https://detail-browser.vivo.com.cn/v115/index.html?appId=40425",
+    "official_url": "https://detail-browser.vivo.com.cn/v115/index.html?appId=40425",
+    "checked_on": "2026-12-04",
+    "status": "verified",
+    "notes": "已比对商店元数据和 APK 清单。",
+    "verification": {
+      "date": "2026-12-04",
+      "version": "11.2.25",
+      "version_code": "932",
+      "publisher": "优酷信息技术（北京）有限公司",
+      "certificates": [
+        "c7dfd19f8199b80615ea6e70ab46f85d87f36af26501f4e02d5c2cba85e802fb"
+      ]
+    }
+  },
+  {
+    "name": "芒果TV",
+    "package": "com.hunantv.imgo.activity",
+    "category": "video",
+    "source_type": "vivo",
+    "source_url": "https://detail-browser.vivo.com.cn/v115/index.html?appId=48349",
+    "official_url": "https://detail-browser.vivo.com.cn/v115/index.html?appId=48349",
+    "checked_on": "2026-12-04",
+    "status": "verified",
+    "notes": "已比对商店元数据和 APK 清单。",
+    "verification": {
+      "date": "2026-12-04",
+      "version": "9.4.9",
+      "version_code": "9409100",
+      "publisher": "湖南快乐阳光互动娱乐传媒有限公司",
+      "certificates": [
+        "f830abf0a4d41ba94b1e3a6ef35cef4331b714d2aa734dceeee43c63514809bf"
+      ]
+    }
+  }
+]

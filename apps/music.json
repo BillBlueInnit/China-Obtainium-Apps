@@ -1,0 +1,62 @@
+[
+  {
+    "name": "网易云音乐",
+    "package": "com.netease.cloudmusic",
+    "category": "music",
+    "source_type": "vivo",
+    "source_url": "https://detail-browser.vivo.com.cn/v115/index.html?appId=48237",
+    "official_url": "https://detail-browser.vivo.com.cn/v115/index.html?appId=48237",
+    "checked_on": "2026-12-04",
+    "status": "verified",
+    "notes": "已比对商店元数据和 APK 清单。",
+    "verification": {
+      "date": "2026-12-04",
+      "version": "9.6.40",
+      "version_code": "9006040",
+      "publisher": "杭州乐读科技有限公司",
+      "certificates": [
+        "54254d2be09daef48dedc2b4a4f497d153e14ed9d70814fc9c360ee9240827f7"
+      ]
+    }
+  },
+  {
+    "name": "QQ音乐",
+    "package": "com.tencent.qqmusic",
+    "category": "music",
+    "source_type": "vivo",
+    "source_url": "https://detail-browser.vivo.com.cn/v115/index.html?appId=2513",
+    "official_url": "https://detail-browser.vivo.com.cn/v115/index.html?appId=2513",
+    "checked_on": "2026-12-04",
+    "status": "verified",
+    "notes": "已比对商店元数据和 APK 清单。",
+    "verification": {
+      "date": "2026-12-04",
+      "version": "21.0.5.8",
+      "version_code": "7758",
+      "publisher": "腾讯音乐娱乐（深圳）有限公司",
+      "certificates": [
+        "bf3db8c6cbbf11104eb62fc20e9dfb27b37445d84bdb529241ed498b0044fa1e"
+      ]
+    }
+  },
+  {
+    "name": "酷狗音乐",
+    "package": "com.kugou.android",
+    "category": "music",
+    "source_type": "vivo",
+    "source_url": "https://detail-browser.vivo.com.cn/v115/index.html?appId=47698",
+    "official_url": "https://detail-browser.vivo.com.cn/v115/index.html?appId=47698",
+    "checked_on": "2026-12-04",
+    "status": "verified",
+    "notes": "已比对商店元数据和 APK 清单。",
+    "verification": {
+      "date": "2026-12-04",
+      "version": "20.9.2",
+      "version_code": "20929",
+      "publisher": "广州酷狗计算机科技有限公司",
+      "certificates": [
+        "f82fcbad134685bfd459f937066995043cd11fc0f96588e24ba3d04a7563bcf1"
+      ]
+    }
+  }
+]

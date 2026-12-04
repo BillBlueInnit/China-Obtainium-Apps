@@ -1,0 +1,183 @@
+[
+  {
+    "name": "微信",
+    "package": "com.tencent.mm",
+    "category": "social",
+    "source_type": "vivo",
+    "source_url": "https://detail-browser.vivo.com.cn/v115/index.html?appId=40413",
+    "official_url": "https://detail-browser.vivo.com.cn/v115/index.html?appId=40413",
+    "checked_on": "2026-12-04",
+    "status": "verified",
+    "notes": "vivo 渠道提供 Android APK，已核对包名与版本。",
+    "verification": {
+      "date": "2026-12-04",
+      "version": "8.0.80",
+      "version_code": "3220",
+      "publisher": "腾讯科技（北京）有限公司",
+      "certificates": [
+        "0fe4ff85c215918396dadc7cd8ce6963339af33d37751a56e54c7206b63a3c7c"
+      ]
+    }
+  },
+  {
+    "name": "QQ",
+    "package": "com.tencent.mobileqq",
+    "category": "social",
+    "source_type": "vivo",
+    "source_url": "https://detail-browser.vivo.com.cn/v115/index.html?appId=40439",
+    "official_url": "https://detail-browser.vivo.com.cn/v115/index.html?appId=40439",
+    "checked_on": "2026-12-04",
+    "status": "verified",
+    "notes": "已比对商店元数据和 APK 清单。",
+    "verification": {
+      "date": "2026-12-04",
+      "version": "9.3.90",
+      "version_code": "17090",
+      "publisher": "深圳市腾讯计算机系统有限公司",
+      "certificates": [
+        "ea6e97ad6c34f7039a9c6daba732c97d0e098e83ede2b4d52c76eb0184ac7a38"
+      ]
+    }
+  },
+  {
+    "name": "企业微信",
+    "package": "com.tencent.wework",
+    "category": "social",
+    "source_type": "vivo",
+    "source_url": "https://detail-browser.vivo.com.cn/v115/index.html?appId=1136333",
+    "official_url": "https://detail-browser.vivo.com.cn/v115/index.html?appId=1136333",
+    "checked_on": "2026-12-04",
+    "status": "verified",
+    "notes": "已比对商店元数据和 APK 清单。",
+    "verification": {
+      "date": "2026-12-04",
+      "version": "5.0.16",
+      "version_code": "87399",
+      "publisher": "广州腾讯科技有限公司",
+      "certificates": [
+        "66896ae0aae48b9e963a3e034fa2ca813ca2f661f53619a92263a8a5c2e3f388"
+      ]
+    }
+  },
+  {
+    "name": "TIM",
+    "package": "com.tencent.tim",
+    "category": "social",
+    "source_type": "vivo",
+    "source_url": "https://detail-browser.vivo.com.cn/v115/index.html?appId=1652498",
+    "official_url": "https://detail-browser.vivo.com.cn/v115/index.html?appId=1652498",
+    "checked_on": "2026-12-04",
+    "status": "verified",
+    "notes": "已比对商店元数据和 APK 清单。",
+    "verification": {
+      "date": "2026-12-04",
+      "version": "4.1.0",
+      "version_code": "4050",
+      "publisher": "腾讯科技（深圳）有限公司",
+      "certificates": [
+        "aa06629a932c0554aac4eb180cbc1c6c68dfa33cf8475936cf3a2beab11a5f36"
+      ]
+    }
+  },
+  {
+    "name": "钉钉",
+    "package": "com.alibaba.android.rimet",
+    "category": "social",
+    "source_type": "vivo",
+    "source_url": "https://detail-browser.vivo.com.cn/v115/index.html?appId=88069",
+    "official_url": "https://detail-browser.vivo.com.cn/v115/index.html?appId=88069",
+    "checked_on": "2026-12-04",
+    "status": "verified",
+    "notes": "已比对商店元数据和 APK 清单。",
+    "verification": {
+      "date": "2026-12-04",
+      "version": "9.0.10",
+      "version_code": "1282",
+      "publisher": "钉钉科技有限公司",
+      "certificates": [
+        "a680d36e6014d4d7b5ec64dc79b576ebe96a48c6dca9121355c946c900e926f2"
+      ]
+    }
+  },
+  {
+    "name": "飞书",
+    "package": "com.ss.android.lark",
+    "category": "social",
+    "source_type": "vivo",
+    "source_url": "https://detail-browser.vivo.com.cn/v115/index.html?appId=2369030",
+    "official_url": "https://detail-browser.vivo.com.cn/v115/index.html?appId=2369030",
+    "checked_on": "2026-12-04",
+    "status": "verified",
+    "notes": "已比对商店元数据和 APK 清单。",
+    "verification": {
+      "date": "2026-12-04",
+      "version": "8.9.5",
+      "version_code": "8090550",
+      "publisher": "北京飞书科技有限公司",
+      "certificates": [
+        "c80ad6826d563bc397cbc5a3babf317c0fdc8da9efbeb501a7ca39426d021944",
+        "d3f0e06b185518663e2afea2fcd528f5b0b8ca6c3b47e57b22893715043572ec"
+      ]
+    }
+  },
+  {
+    "name": "微博",
+    "package": "com.sina.weibo",
+    "category": "social",
+    "source_type": "vivo",
+    "source_url": "https://detail-browser.vivo.com.cn/v115/index.html?appId=3170",
+    "official_url": "https://detail-browser.vivo.com.cn/v115/index.html?appId=3170",
+    "checked_on": "2026-12-04",
+    "status": "verified",
+    "notes": "已比对商店元数据和 APK 清单。",
+    "verification": {
+      "date": "2026-12-04",
+      "version": "16.12.0",
+      "version_code": "8299",
+      "publisher": "微梦创科网络科技（中国）有限公司",
+      "certificates": [
+        "a078c30f0a58e63d06ca5fc7c42195f6a4940215d4bcd23d940b7ea03e86379d"
+      ]
+    }
+  },
+  {
+    "name": "小红书",
+    "package": "com.xingin.xhs",
+    "category": "social",
+    "source_type": "vivo",
+    "source_url": "https://detail-browser.vivo.com.cn/v115/index.html?appId=61278",
+    "official_url": "https://detail-browser.vivo.com.cn/v115/index.html?appId=61278",
+    "checked_on": "2026-12-04",
+    "status": "verified",
+    "notes": "已比对商店元数据和 APK 清单。",
+    "verification": {
+      "date": "2026-12-04",
+      "version": "9.57.0",
+      "version_code": "9570805",
+      "publisher": "行吟信息科技（上海）有限公司",
+      "certificates": [
+        "f375f0f6af7c94c364b35cd6f6a66d64aefae66e32f935b48773c0faad04c121"
+      ]
+    }
+  },
+  {
+    "name": "陌陌",
+    "package": "com.immomo.momo",
+    "category": "social",
+    "source_type": "vivo",
+    "source_url": "https://detail-browser.vivo.com.cn/v115/index.html?appId=47077",
+    "official_url": "https://detail-browser.vivo.com.cn/v115/index.html?appId=47077",
+    "checked_on": "2026-12-04",
+    "status": "verified",
+    "notes": "已比对商店元数据和 APK 清单。",
+    "verification": {
+      "date": "2026-12-04",
+      "version": "9.23.6",
+      "version_code": "15324",
+      "publisher": "北京陌陌科技集团有限公司",
+      "certificates": [
+        "df487d839fee8a72b88199ca70c6c8360d3bee8e7c365a3e71dcc836bc66548f"
+      ]
+    }
+  }
+]
