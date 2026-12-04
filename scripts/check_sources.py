@@ -66,7 +66,9 @@ def main():
     parser.add_argument("--timeout", type=float, default=12)
     parser.add_argument("--workers", type=int, default=8)
     parser.add_argument("--attempts", type=int, default=3)
-    parser.add_argument("--strict", action="store_true", help="exit 2 if there are any source or network anomalies")
+    failure_mode = parser.add_mutually_exclusive_group()
+    failure_mode.add_argument("--strict", action="store_true", help="exit 2 if there are any source or network anomalies")
+    failure_mode.add_argument("--fail-on-source-error", action="store_true", help="exit 2 on source errors and report transient network errors")
     args = parser.parse_args()
     if not 0 < args.timeout <= 60 or not 1 <= args.workers <= 16 or not 1 <= args.attempts <= 5:
         parser.error("Invalid timeout, worker count, or attempt count")
@@ -83,7 +85,7 @@ def main():
     except (OSError, ValueError) as error:
         parser.exit(1, f"Source check failed: {error}\n")
     print(f"Sources: {report['counts']}. Reports: {output}")
-    if args.strict and (totals["network_error"] or totals["source_error"]):
+    if (args.strict and totals["network_error"]) or ((args.strict or args.fail_on_source_error) and totals["source_error"]):
         parser.exit(2)
 
 

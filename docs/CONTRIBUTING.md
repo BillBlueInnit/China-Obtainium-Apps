@@ -23,7 +23,7 @@
 
 ## 本地检查
 
-需要 Python 3.11 或以上，仅使用标准库。在仓库根目录执行：
+需要 Python 3.11 或以上，仅使用标准库。请在仓库根目录运行以下命令。
 
 ```sh
 python scripts/merge.py
@@ -40,4 +40,4 @@ Obtainium v1.7.5 的 `ExportSchema` 接收 `schemaVersion: 2` 和 `apps`。本�
 
 ## 巡检历史
 
-Actions 的 **Obtainium catalog** 工作流会对推送和 PR 做结构检查。推送、每周定时及手动运行会另外检查线上来源。`Source status` 作业仅有 `contents: read`，每次运行把报告附到摘要，并上传独立命名的 artifact，默认保留 90 天（受仓库上限限制）。需要长期追踪的异常和恢复记录通过普通 PR 写回清单，Git 保留复核历史。
+Actions 的 **Obtainium catalog** 工作流会对推送和 PR 做结构检查。推送、每周定时及手动运行会另外检查线上来源。`Source status` 作业仅有 `contents: read`，每次运行把报告附到摘要，并上传独立命名的 artifact，默认保留 90 天（受仓库上限限制）。网络异常会重试，连续失败时发出警告。来源内容异常会使作业失败，报告仍会上传。需要长期追踪的异常和恢复记录通过普通 PR 写回清单，Git 保留复核历史。

@@ -1,7 +1,9 @@
 from http.client import HTTPMessage
 from io import BytesIO
+import json
 from pathlib import Path
 import sys
+from tempfile import TemporaryDirectory
 import unittest
 from unittest.mock import Mock, patch
 from urllib.error import HTTPError, URLError
@@ -9,7 +11,7 @@ from urllib.error import HTTPError, URLError
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "scripts"))
 
 from catalog import load_catalog
-from check_sources import check_app
+from check_sources import check_app, main
 from sources import (
     OPPO_COMMUNITY_APK, OPPO_COMMUNITY_PACKAGE, VIVO_WEBSITE_API, VIVO_WEBSITE_PACKAGE,
     RangeFile, check_direct_apk, check_vivo_website, vivo_download_urls,
@@ -86,3 +88,20 @@ class SourceTests(unittest.TestCase):
         app = {"source_url": OPPO_COMMUNITY_APK, "package": OPPO_COMMUNITY_PACKAGE}
         check_direct_apk(app, timeout=2)
         inspect.assert_called_once_with(OPPO_COMMUNITY_APK, OPPO_COMMUNITY_PACKAGE, 2)
+
+    def test_ci_writes_reports_for_both_network_and_content_errors(self):
+        base = {"name": self.record["name"], "last_verified": "2026-12-04", "detail": "Test failure"}
+        for state in ("network_error", "source_error"):
+            with self.subTest(state=state), TemporaryDirectory() as directory:
+                argv = ["check_sources.py", "--output", directory, "--fail-on-source-error"]
+                with patch.object(sys, "argv", argv), patch("check_sources.load_catalog", return_value=[self.record]), \
+                     patch("check_sources.check_app", return_value=base | {"result": state}), patch("builtins.print"):
+                    if state == "source_error":
+                        with self.assertRaises(SystemExit) as error:
+                            main()
+                        self.assertEqual(error.exception.code, 2)
+                    else:
+                        main()
+                report = json.loads((Path(directory) / "sources.json").read_bytes())
+                self.assertEqual(report["counts"][state], 1)
+                self.assertTrue((Path(directory) / "sources.md").is_file())
