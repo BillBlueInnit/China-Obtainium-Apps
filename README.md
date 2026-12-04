@@ -35,7 +35,13 @@ Obtainium 也支持 GitHub Releases、应用宝、华为 AppGallery、官方网�
 
 <!-- publication:start -->
 
-当前为本地版本，GitHub 仓库和 Raw JSON 地址尚未发布。可从项目根目录获取 [apps.json](apps.json)。
+批量配置的 Raw JSON 地址可直接复制：
+
+```text
+https://raw.githubusercontent.com/BillBlueInnit/China-Obtainium-Apps/main/apps.json
+```
+
+[打开 Raw JSON](https://raw.githubusercontent.com/BillBlueInnit/China-Obtainium-Apps/main/apps.json) · [查看 GitHub 仓库](https://github.com/BillBlueInnit/China-Obtainium-Apps)
 
 <!-- publication:end -->
 
@@ -48,8 +54,8 @@ Obtainium v1.7.5 的「从 URL 列表导入」接收逐行填写的应用来源�
 ## 贡献和维护
 
 - 提交新应用时，在对应分类清单附上具体官方分发页和验证证据，再重新生成导入文件。[贡献指南](docs/CONTRIBUTING.md)
-- 来源失效时，可在仓库 Issues 报告应用名、包名、出错日期、Obtainium 版本、设备架构及错误信息。发布前也可在本地记录待复核项。请清理日志中的个人信息。
-- GitHub Actions 会检查每次推送和 PR，并于每周一 09:17（北京时间）巡检来源。每次巡检都生成 Markdown 和 JSON 报告。短期超时、限流和来源内容异常会进入报告，目录保留既有配置和历史状态。
+- 来源失效时，可在仓库 Issues 报告应用名、包名、出错日期、Obtainium 版本、设备架构及错误信息。请清理日志中的个人信息。[报告来源失效](https://github.com/BillBlueInnit/China-Obtainium-Apps/issues/new)
+- GitHub Actions 会检查每次推送和 PR，并于每周一 09:17（北京时间）巡检来源。每次巡检都生成 Markdown 和 JSON 报告。短期超时、限流和来源内容异常会进入报告，目录保留既有配置和历史状态。[查看巡检运行](https://github.com/BillBlueInnit/China-Obtainium-Apps/actions/workflows/validate.yml)
 - 本项目的维护由分类清单、可重复的构建与巡检脚本驱动。来源更换、签名轮换和应用下线由维护者根据证据审核。[验证和维护记录](docs/APP_STATUS.md)
 
 本项目使用 [MIT 许可证](LICENSE)。应用、商标和 APK 的权利归各自权利人所有。
