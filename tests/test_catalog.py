@@ -49,11 +49,17 @@ class CatalogTests(unittest.TestCase):
                 with self.assertRaises(ValueError):
                     validate_import(payload)
 
+    def test_game_export_rejects_store_distribution(self):
+        payload = import_payload([self.record])
+        payload["apps"][0]["categories"] = [CATEGORIES["games"]]
+        with self.assertRaisesRegex(ValueError, "official-server"):
+            validate_import(payload)
+
     def test_catalog_rejects_duplicate_package_across_categories(self):
         with TemporaryDirectory() as directory:
             root = Path(directory)
             (root / "apps").mkdir()
-            first, second = list(CATEGORIES)[:2]
+            first, second = [key for key in CATEGORIES if key != "games"][:2]
             duplicate = self.record | {"category": second, "name": "Other name", "source_url": self.record["source_url"] + "0"}
             records = {first: [self.record | {"category": first}], second: [duplicate]}
             for category in CATEGORIES:

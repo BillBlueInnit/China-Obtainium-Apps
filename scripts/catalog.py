@@ -15,6 +15,7 @@ from sources import (
 
 ROOT = Path(__file__).resolve().parents[1]
 CATEGORIES = {
+    "games": "游戏与社区",
     "social": "社交通讯", "shopping": "购物与支付", "video": "视频", "music": "音乐",
     "travel": "地图与出行", "tools": "浏览器与工具", "news": "新闻与阅读", "system": "系统与智能设备",
 }
@@ -22,6 +23,8 @@ STATUSES = {"verified": "已验证", "pending": "待验证", "unavailable": "当
 SOURCE_LABELS = {"vivo": "vivo 应用商店（中国大陆）", "html": "vivo 官网下载接口", "direct_apk": "OPPO 官方 APK 直链"}
 SOURCE_SETTINGS = {"vivo": {}, "html": VIVO_WEBSITE_SETTINGS, "direct_apk": DIRECT_SETTINGS}
 FIXED_SOURCES = {"html": (VIVO_WEBSITE_API, VIVO_WEBSITE_PACKAGE), "direct_apk": (OPPO_COMMUNITY_APK, OPPO_COMMUNITY_PACKAGE)}
+# Each entry binds a game package to its verified vendor download and evidence page.
+OFFICIAL_GAME_SOURCES = {}
 PACKAGE = re.compile(r"[A-Za-z][A-Za-z0-9_]*(?:\.[A-Za-z][A-Za-z0-9_]*)+")
 CERTIFICATE = re.compile(r"[0-9a-f]{64}")
 FIELDS = {"name", "package", "category", "source_type", "source_url", "official_url", "checked_on", "status", "notes", "verification"}
@@ -92,6 +95,9 @@ def iso_day(value):
 def valid_source(kind, url, package):
     if not https_url(url):
         return False
+    permitted = OFFICIAL_GAME_SOURCES.get(package)
+    if kind == "direct_apk" and permitted and permitted[0] == url:
+        return True
     if kind == "vivo":
         return bool(VIVO_SOURCE_RE.fullmatch(url))
     return isinstance(kind, str) and FIXED_SOURCES.get(kind) == (url, package)
@@ -113,6 +119,9 @@ def validate_record(app, category):
         require(app["source_url"] is None, "A source URL requires a supported source type")
     else:
         require(valid_source(kind, app["source_url"], package), "Invalid Obtainium application source")
+    if category == "games" and kind is not None:
+        require(kind == "direct_apk" and OFFICIAL_GAME_SOURCES.get(package) == (app["source_url"], app["official_url"]),
+                "Games require an approved first-party, official-server Android package")
     proof = app["verification"]
     if app["status"] == "verified" or proof is not None:
         require(package is not None and kind is not None and app["official_url"] is not None, "Verified evidence requires package and source URLs")
@@ -127,7 +136,7 @@ def validate_record(app, category):
 
 def load_catalog(root=ROOT):
     directory = root / "apps"
-    require({path.stem for path in directory.glob("*.json")} == CATEGORIES.keys(), "Catalog files must match the eight categories")
+    require({path.stem for path in directory.glob("*.json")} == CATEGORIES.keys(), "Catalog files must match the configured categories")
     catalog = []
     seen = {field: set() for field in ("name", "package", "source_url")}
     for category in CATEGORIES:
@@ -176,8 +185,13 @@ def validate_import(payload):
         require(PACKAGE.fullmatch(app["id"]) and app["id"].casefold() not in ids, "Invalid or duplicate Obtainium app ID")
         ids.add(app["id"].casefold())
         kind = next((kind for kind, (url, _) in FIXED_SOURCES.items() if url == app["url"]), "vivo")
+        if OFFICIAL_GAME_SOURCES.get(app["id"], (None,))[0] == app["url"]:
+            kind = "direct_apk"
         require(valid_source(kind, app["url"], app["id"]), "Invalid active application URL")
         require(isinstance(app["categories"], list) and len(app["categories"]) == 1 and app["categories"][0] in CATEGORIES.values(), "Invalid Obtainium categories")
+        if app["categories"] == [CATEGORIES["games"]]:
+            require(kind == "direct_apk" and OFFICIAL_GAME_SOURCES.get(app["id"], (None,))[0] == app["url"],
+                    "Game imports require an approved official-server download")
         require(app["apkUrls"] == "[]", "Expected an uncached APK URL list")
         require(isinstance(app["additionalSettings"], str), "additionalSettings must be a JSON string")
         settings = strict_json(app["additionalSettings"])
