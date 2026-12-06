@@ -9,7 +9,7 @@ from tempfile import NamedTemporaryFile
 from urllib.parse import urlsplit
 
 from sources import (
-    DIRECT_SETTINGS, OPPO_COMMUNITY_APK, OPPO_COMMUNITY_PACKAGE, VIVO_SOURCE_RE,
+    ARKNIGHTS_DOWNLOAD, ARKNIGHTS_PACKAGE, DIRECT_SETTINGS, OPPO_COMMUNITY_APK, OPPO_COMMUNITY_PACKAGE, VIVO_SOURCE_RE,
     VIVO_WEBSITE_API, VIVO_WEBSITE_PACKAGE, VIVO_WEBSITE_SETTINGS,
 )
 
@@ -20,11 +20,11 @@ CATEGORIES = {
     "travel": "地图与出行", "tools": "浏览器与工具", "news": "新闻与阅读", "system": "系统与智能设备",
 }
 STATUSES = {"verified": "已验证", "pending": "待验证", "unavailable": "当前无法通过 Obtainium 更新"}
-SOURCE_LABELS = {"vivo": "vivo 应用商店（中国大陆）", "html": "vivo 官网下载接口", "direct_apk": "OPPO 官方 APK 直链"}
+SOURCE_LABELS = {"vivo": "vivo 应用商店（中国大陆）", "html": "vivo 官网下载接口", "direct_apk": "厂商官网 APK 直链"}
 SOURCE_SETTINGS = {"vivo": {}, "html": VIVO_WEBSITE_SETTINGS, "direct_apk": DIRECT_SETTINGS}
 FIXED_SOURCES = {"html": (VIVO_WEBSITE_API, VIVO_WEBSITE_PACKAGE), "direct_apk": (OPPO_COMMUNITY_APK, OPPO_COMMUNITY_PACKAGE)}
 # Each entry binds a game package to its verified vendor download and evidence page.
-OFFICIAL_GAME_SOURCES = {}
+OFFICIAL_GAME_SOURCES = {ARKNIGHTS_PACKAGE: (ARKNIGHTS_DOWNLOAD, "https://ak.hypergryph.com/lps/v26")}
 PACKAGE = re.compile(r"[A-Za-z][A-Za-z0-9_]*(?:\.[A-Za-z][A-Za-z0-9_]*)+")
 CERTIFICATE = re.compile(r"[0-9a-f]{64}")
 FIELDS = {"name", "package", "category", "source_type", "source_url", "official_url", "checked_on", "status", "notes", "verification"}
@@ -166,11 +166,14 @@ def import_payload(catalog):
         proof = app["verification"]
         settings = {"refreshBeforeDownload": True, "allowedSigningCertHashes": "\n".join(proof["certificates"])}
         settings.update(SOURCE_SETTINGS[app["source_type"]])
-        apps.append({
+        exported = {
             "id": app["package"], "name": app["name"], "author": proof["publisher"],
             "url": app["source_url"], "additionalSettings": json.dumps(settings, separators=(",", ":")),
             "apkUrls": "[]", "categories": [CATEGORIES[app["category"]]],
-        })
+        }
+        if app["package"] in OFFICIAL_GAME_SOURCES:
+            exported["overrideSource"] = "DirectAPKLink"
+        apps.append(exported)
     return {"schemaVersion": 2, "apps": apps}
 
 
@@ -180,7 +183,12 @@ def validate_import(payload):
     require(isinstance(payload["apps"], list) and payload["apps"], "Obtainium export must contain apps")
     ids = set()
     for app in payload["apps"]:
-        require(isinstance(app, dict) and app.keys() == IMPORT_FIELDS, "Unexpected or missing Obtainium app fields")
+        require(isinstance(app, dict), "Expected an Obtainium app object")
+        official_game = app.get("id") in OFFICIAL_GAME_SOURCES
+        expected_fields = IMPORT_FIELDS | {"overrideSource"} if official_game else IMPORT_FIELDS
+        require(app.keys() == expected_fields, "Unexpected or missing Obtainium app fields")
+        if official_game:
+            require(app["overrideSource"] == "DirectAPKLink", "Official game requires the direct APK source override")
         require(all(nonempty(app[key]) for key in ("id", "url", "name", "author")), "Missing Obtainium app identity")
         require(PACKAGE.fullmatch(app["id"]) and app["id"].casefold() not in ids, "Invalid or duplicate Obtainium app ID")
         ids.add(app["id"].casefold())

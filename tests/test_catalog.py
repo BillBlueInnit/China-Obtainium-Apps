@@ -13,7 +13,7 @@ from merge import files_to_generate
 
 class CatalogTests(unittest.TestCase):
     def setUp(self):
-        self.record = next(app for app in load_catalog() if app["status"] == "verified")
+        self.record = next(app for app in load_catalog() if app["status"] == "verified" and app["source_type"] == "vivo")
 
     def test_checked_in_export_matches_reviewed_catalog(self):
         catalog = load_catalog()

@@ -2,10 +2,11 @@
 
 此文件由 `python scripts/merge.py` 从分类清单生成。在线巡检报告见 Actions。
 
-清单共 56 款，导入 55 款，待验证 1 款，当前无法通过 Obtainium 更新 0 款。
+清单共 57 款，导入 56 款，待验证 1 款，当前无法通过 Obtainium 更新 0 款。
 
 | 应用 | 分类 | Android 包名 | 来源 | 最近复核 | 最近验证成功 | 状态 | 备注 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
+| 明日方舟 | 游戏与社区 | `com.hypergryph.arknights` | [厂商官网 APK 直链](<https://ak.hypergryph.com/downloads/android_lastest>) | 2026-12-06 | 2026-12-06 | 已验证 | 鹰角官网下载入口跳转至官服 arknights-hg 安装包。完整下载并使用 Android SDK apksigner 验签，aapt2 核对版本、包名；仅有 ARM64、ARMv7 制品。APK SHA-256 221ca214576dcb4ee0730b211350b3ca6230509521c273c0a8a0d03537ae1f6b |
 | 微信 | 社交通讯 | `com.tencent.mm` | [vivo 应用商店（中国大陆）](<https://detail-browser.vivo.com.cn/v115/index.html?appId=40413>) | 2026-12-04 | 2026-12-04 | 已验证 | vivo 渠道提供 Android APK，已核对包名与版本。 |
 | QQ | 社交通讯 | `com.tencent.mobileqq` | [vivo 应用商店（中国大陆）](<https://detail-browser.vivo.com.cn/v115/index.html?appId=40439>) | 2026-12-04 | 2026-12-04 | 已验证 | 已比对商店元数据和 APK 清单。 |
 | 企业微信 | 社交通讯 | `com.tencent.wework` | [vivo 应用商店（中国大陆）](<https://detail-browser.vivo.com.cn/v115/index.html?appId=1136333>) | 2026-12-04 | 2026-12-04 | 已验证 | 已比对商店元数据和 APK 清单。 |
@@ -60,5 +61,5 @@
 | 小米运动健康 | 系统与智能设备 | `com.mi.health` | [vivo 应用商店（中国大陆）](<https://detail-browser.vivo.com.cn/v115/index.html?appId=2762061>) | 2026-12-04 | 2026-12-04 | 已验证 | 已比对商店元数据和 APK 清单。 |
 | 华为运动健康 | 系统与智能设备 | `com.huawei.health` | [vivo 应用商店（中国大陆）](<https://detail-browser.vivo.com.cn/v115/index.html?appId=771135>) | 2026-12-04 | 2026-12-04 | 已验证 | 已使用 Android SDK 对该渠道 APK 执行全包验签。 |
 | 华为智慧生活 | 系统与智能设备 | `com.huawei.smarthome` | [vivo 应用商店（中国大陆）](<https://detail-browser.vivo.com.cn/v115/index.html?appId=2093351>) | 2026-12-04 | 2026-12-04 | 已验证 | 已比对商店元数据和 APK 清单。 |
-| OPPO社区 | 系统与智能设备 | `com.oppo.community` | [OPPO 官方 APK 直链](<https://imgfs.oppo.cn/uploads/common/OPPOCommunity.apk?v=2022-11-04>) | 2026-12-04 | 2026-12-04 | 已验证 | 中国大陆版。使用官方固定地址，通过 APK 部分内容哈希检查更新。 |
+| OPPO社区 | 系统与智能设备 | `com.oppo.community` | [厂商官网 APK 直链](<https://imgfs.oppo.cn/uploads/common/OPPOCommunity.apk?v=2022-11-04>) | 2026-12-04 | 2026-12-04 | 已验证 | 中国大陆版。使用官方固定地址，通过 APK 部分内容哈希检查更新。 |
 | vivo官网 | 系统与智能设备 | `com.vivo.space` | [vivo 官网下载接口](<https://www.vivo.com.cn/floating/downLoad>) | 2026-12-04 | 2026-12-04 | 已验证 | 非 vivo 手机分发渠道。vivo 预装渠道同包名、签名不同。 |

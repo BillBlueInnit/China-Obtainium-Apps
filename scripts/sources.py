@@ -20,6 +20,8 @@ VIVO_WEBSITE_UA = "Mozilla/5.0 (Linux; Android 15; Pixel 8) AppleWebKit/537.36 C
 VIVO_WEBSITE_CDN = r"^https://cn-exstatic-vivofs\.iqoo\.com/[A-Za-z0-9_/-]+\.apk$"
 OPPO_COMMUNITY_APK = "https://imgfs.oppo.cn/uploads/common/OPPOCommunity.apk?v=2022-11-04"
 OPPO_COMMUNITY_PACKAGE = "com.oppo.community"
+ARKNIGHTS_DOWNLOAD = "https://ak.hypergryph.com/downloads/android_lastest"
+ARKNIGHTS_PACKAGE = "com.hypergryph.arknights"
 DIRECT_SETTINGS = {"defaultPseudoVersioningMethod": "partialAPKHash"}
 VIVO_WEBSITE_SETTINGS = {
     **DIRECT_SETTINGS,
@@ -183,6 +185,23 @@ def inspect_https_download(url, package, timeout):
 
 
 def check_direct_apk(app, timeout):
+    if (app["source_url"], app["package"]) == (ARKNIGHTS_DOWNLOAD, ARKNIGHTS_PACKAGE):
+        expected = (
+            r"https://launcher\.hypergryph\.com/game/latest/GzD1CpaWgmSq1wew/1/1",
+            r"https://ak\.hycdn\.cn/GzD1CpaWgmSq1wew/[^?#]+/arknights-hg-[0-9]+\.apk",
+        )
+        url = ARKNIGHTS_DOWNLOAD
+        for target in expected:
+            try:
+                with request(url, timeout, Range="bytes=0-0") as response:
+                    raise ValueError(f"Expected an official Arknights redirect, received HTTP {response.status}")
+            except HTTPError as error:
+                with error:
+                    next_url = error.headers.get("Location", "")
+                    if error.code not in {301, 302, 303, 307, 308} or not re.fullmatch(target, next_url):
+                        raise ValueError("Unexpected Arknights official download redirect") from error
+            url = next_url
+        return inspect_https_download(url, ARKNIGHTS_PACKAGE, timeout)
     if (app["source_url"], app["package"]) != (OPPO_COMMUNITY_APK, OPPO_COMMUNITY_PACKAGE):
         raise ValueError("Invalid OPPO Community APK source")
     return inspect_https_download(app["source_url"], app["package"], timeout)

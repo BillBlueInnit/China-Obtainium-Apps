@@ -2,6 +2,18 @@
   "schemaVersion": 2,
   "apps": [
     {
+      "id": "com.hypergryph.arknights",
+      "name": "明日方舟",
+      "author": "上海鹰角网络科技有限公司",
+      "url": "https://ak.hypergryph.com/downloads/android_lastest",
+      "additionalSettings": "{\"refreshBeforeDownload\":true,\"allowedSigningCertHashes\":\"0c19c23babe855598f7424c180d930a231782f87b626bb3d55ca7335e13720af\",\"defaultPseudoVersioningMethod\":\"partialAPKHash\"}",
+      "apkUrls": "[]",
+      "categories": [
+        "游戏与社区"
+      ],
+      "overrideSource": "DirectAPKLink"
+    },
+    {
       "id": "com.tencent.mm",
       "name": "微信",
       "author": "腾讯科技（北京）有限公司",

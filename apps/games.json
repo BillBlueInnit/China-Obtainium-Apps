@@ -1,1 +1,22 @@
-[]
+[
+  {
+    "name": "明日方舟",
+    "package": "com.hypergryph.arknights",
+    "category": "games",
+    "source_type": "direct_apk",
+    "source_url": "https://ak.hypergryph.com/downloads/android_lastest",
+    "official_url": "https://ak.hypergryph.com/lps/v26",
+    "checked_on": "2026-12-06",
+    "status": "verified",
+    "notes": "鹰角官网下载入口跳转至官服 arknights-hg 安装包。完整下载并使用 Android SDK apksigner 验签，aapt2 核对版本、包名；仅有 ARM64、ARMv7 制品。APK SHA-256 221ca214576dcb4ee0730b211350b3ca6230509521c273c0a8a0d03537ae1f6b",
+    "verification": {
+      "date": "2026-12-06",
+      "version": "2.8.01",
+      "version_code": "220",
+      "publisher": "上海鹰角网络科技有限公司",
+      "certificates": [
+        "0c19c23babe855598f7424c180d930a231782f87b626bb3d55ca7335e13720af"
+      ]
+    }
+  }
+]
